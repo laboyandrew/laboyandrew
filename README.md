@@ -33,7 +33,7 @@ I fix computers and build tools that make tech support easier.
 
 ### ⭐ Featured Project
 
-**[JDBC Class Library](https://github.com/drewserr/jdbc-class-library)**
+**[JDBC Class Library](https://github.com/laboyandrew/jdbc-class-library)**
 A Java desktop app for viewing, adding, and deleting SQL Server records.
 
 ---
