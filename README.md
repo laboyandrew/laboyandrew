@@ -1,45 +1,34 @@
-<div align="center">
+```text
+andrew@nyc:~$ systeminfo
 
-# Hi, I'm Andrew 👋
+  ┌──────────────┐    NAME       Andrew Laboy
+  │  >_          │    ROLE       IT Support Technician
+  │              │    LOCATION   New York City
+  │              │    SCHOOL     Queens College, Computer Science
+  └──────┬───────┘    UPTIME     Fixing computers since 2022
+     ────┴────        STATUS     Open to work
 
-### IT Support Technician | Computer Science Student at Queens College
+andrew@nyc:~$ cat stats.txt
 
-📍 New York City
+  Computers repaired    50+
+  Custom PCs built      20+
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/AndrewLaboy)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laboyandrew13@gmail.com)
+andrew@nyc:~$ ls skills/
 
-</div>
+  support/    hardware repair, OS installs, backups, antivirus
+  systems/    Windows, macOS, Linux
+  code/       Java, SQL, Python, C++
+  tools/      SQL Server, Docker, Git, VS Code
 
----
+andrew@nyc:~$ cat looking_for.txt
 
-### 🔧 What I Do
+  IT support, help desk, and field technician roles in NYC
+```
 
-I fix computers and build tools that make tech support easier.
+### Featured Project
 
-| 💻 50+ | 🖥️ 20+ | 📅 Since 2022 |
-|:---:|:---:|:---:|
-| Desktops and laptops repaired | Custom PCs built | Freelance IT support |
+**[JDBC Class Library](https://github.com/drewserr/jdbc-class-library)**: a Java desktop app for viewing, adding, and deleting SQL Server records.
 
-### 🧰 Tools I Use
+### Contact
 
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### ⭐ Featured Project
-
-**[JDBC Class Library](https://github.com/drewserr/jdbc-class-library)**
-A Java desktop app for viewing, adding, and deleting SQL Server records.
-
----
-
-<div align="center">
-
-**Open to IT support, help desk, and field technician roles in NYC**
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/AndrewLaboy) | [Email](mailto:laboyandrew13@gmail.com)
