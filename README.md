@@ -1,11 +1,45 @@
-# Hi, I'm Andrew
+<div align="center">
 
-I'm an IT support technician and Computer Science student at Queens College in New York City.
+# Hi, I'm Andrew 👋
 
-* I've repaired 50+ desktops and laptops and built 20+ custom PCs since 2022
-* I work with Java, SQL, Python, Windows, and Linux
-* I'm looking for IT support, help desk, and field technician roles
+### IT Support Technician | Computer Science Student at Queens College
 
-**Featured project:** [JDBC Class Library](https://github.com/drewserr/jdbc-class-library), a Java desktop app for managing SQL Server data
+📍 New York City
 
-**Contact:** laboyandrew13@gmail.com | [LinkedIn](https://www.linkedin.com/in/AndrewLaboy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/AndrewLaboy)
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laboyandrew13@gmail.com)
+
+</div>
+
+---
+
+### 🔧 What I Do
+
+I fix computers and build tools that make tech support easier.
+
+| 💻 50+ | 🖥️ 20+ | 📅 Since 2022 |
+|:---:|:---:|:---:|
+| Desktops and laptops repaired | Custom PCs built | Freelance IT support |
+
+### 🧰 Tools I Use
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### ⭐ Featured Project
+
+**[JDBC Class Library](https://github.com/drewserr/jdbc-class-library)**
+A Java desktop app for viewing, adding, and deleting SQL Server records.
+
+---
+
+<div align="center">
+
+**Open to IT support, help desk, and field technician roles in NYC**
+
+</div>
