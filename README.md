@@ -32,6 +32,8 @@ I fix computers and build tools that make tech support easier.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### ⭐ Featured Project
+**[AI Help Desk Assistant](https://github.com/laboyandrew/ai-help-desk-assistant)**
+Three AI steps that sort support tickets, draft fixes, and check the answers.
 
 **[JDBC Class Library](https://github.com/laboyandrew/jdbc-class-library)**
 A Java desktop app for viewing, adding, and deleting SQL Server records.
