@@ -1,47 +1,32 @@
-<div align="center">
+# AI Help Desk Assistant
 
-# Hi, I'm Andrew 👋
+I fix computers on the side, so I made this to learn how to get a few AI steps working together on something I actually know.
 
-### IT Support Technician | Computer Science Student at Queens College
+You type in a tech problem. It figures out what kind of issue it is and how urgent, looks for a matching guide, writes a reply, then double checks that reply against the guide. Nothing counts as approved until you say so, and it all gets saved to a SQLite database.
 
-📍 New York City
+It runs locally with Ollama, so it's free and tickets don't leave your computer. I run it on a GTX 1650 Super. The first ticket is slow while the model loads.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/AndrewLaboy)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laboyandrew13@gmail.com)
+## Running it
 
-</div>
+Install Python 3.10+ and [Ollama](https://ollama.com/download), then:
 
----
+```
+ollama pull llama3.2
+python main.py
+```
 
-### 🔧 What I Do
+`python evaluate.py` runs the 20 sample tickets and prints the score.
 
-I fix computers and build tools that make tech support easier.
+## How it's doing
 
-| 💻 50+ | 🖥️ 20+ | 📅 Since 2022 |
-|:---:|:---:|:---:|
-| Desktops and laptops repaired | Custom PCs built | Freelance IT support |
+It got the type right on all 20 sample tickets. Urgency started at 18 out of 20.
 
-### 🧰 Tools I Use
+I typed in a ticket about clicking a link in a weird email and entering a password, and it called that medium urgency. That should be high, so I added a rule that makes every security ticket high no matter what the model says. Now it's 19 out of 20.
 
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+The sample tickets are pretty clean, so messy real ones would probably score lower.
 
-### ⭐ Featured Project
-**[AI Help Desk Assistant](https://github.com/laboyandrew/ai-help-desk-assistant)**
-Three AI steps that sort support tickets, draft fixes, and check the answers.
+## Next
 
-**[JDBC Class Library](https://github.com/laboyandrew/jdbc-class-library)**
-A Java desktop app for viewing, adding, and deleting SQL Server records.
-
----
-
-<div align="center">
-
-**Open to IT support, help desk, and field technician roles in NYC**
-
-</div>
+* Add tickets from repairs I've done
+* Write more guides
+* Find the last urgency miss
