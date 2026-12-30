@@ -6,7 +6,7 @@
 
 📍 New York City
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/AndrewLaboy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)]([https://www.linkedin.com/in/AndrewLaboy](https://www.linkedin.com/in/andrew-laboy-605585286/))
 [![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laboyandrew13@gmail.com)
 
 </div>
